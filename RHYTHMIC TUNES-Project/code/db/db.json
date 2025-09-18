@@ -1,0 +1,60 @@
+{
+  "items": [
+    
+     {
+      "id": "1",
+      "title": "konjam",
+      "singer": "Armaan Malik",
+      "genre": "romantic",
+      "imgUrl": "https://i.ytimg.com/vi/gdntAuHxzeA/maxresdefault.jpg",
+      "songUrl": "Songs/konjam.mp3"
+    },
+    {
+      "id": "2",
+      "title": "kanave kanave",
+      "singer": "Anirudh Ravichander",
+      "genre": "Breakup",
+      "imgUrl": "https://i1.sndcdn.com/artworks-000096833529-crqcv2-t1080x1080.jpg",
+      "songUrl": "Songs/kanave kanave.mp3"
+    },
+    {
+      "id": "3",
+      "title": "Munbe Vaa",
+      "singer": "A. R. Rahman, Naresh Iyer, and Shreya Ghoshal",
+      "genre": "Romantic",
+      "imgUrl": "https://i.pinimg.com/736x/c6/4f/57/c64f578e1484463a6a8fd6d8cff55af7.jpg",
+      "songUrl": "Songs/Munbe Vaa.mp3"
+    },
+    {
+      "id": "4",
+      "title": "Pookal Pookum",
+      "singer": "Harini, Andrea Jeremiah, Roopkumar Rathod, G. V. Prakash Kumar",
+      "genre": "Melody",
+      "imgUrl": "https://files.prokerala.com/movies/pics/800/madharasapattinam-2917.jpg",
+      "songUrl": "Songs/Pookal Pookum.mp3"
+    },
+    {
+      "id": "5",
+      "title": "Sakkarai Nilave",
+      "singer": "Sharma, Raghavendra, and Vairamuthu",
+      "genre": "Romantic",
+      "imgUrl": "https://i.ytimg.com/vi/B-5njithWLs/hq720.jpg?sqp=-oaymwE7CK4FEIIDSFryq4qpAy0IARUAAAAAGAElAADIQj0AgKJD8AEB-AHUBoAC4AOKAgwIABABGF4gZSgjMA8=&rs=AOn4CLC3ah8HGLI3Qhiu-PVh_dR8mR7YHg",
+      "songUrl": "Songs/Sakkarai Nilave.mp3"
+    },
+    {
+      "id": "6",
+      "title": "aval",
+      "singer": "Priya Himesh, Pradeep Kumar, Santhosh Narayanan",
+      "genre": "Indian Film Pop",
+      "imgUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRXR5O3Ix9bnSkFiZ6U74A3b1RvcrbI0_zu6A&s",
+      "songUrl": "Songs/aval.mp3"
+    }
+
+  ],
+  "favorities": [
+    
+  ],
+  "playlist": [
+    
+  ]
+}
